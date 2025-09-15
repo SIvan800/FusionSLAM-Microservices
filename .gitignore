@@ -12,3 +12,17 @@ mvnw.cmd
 surefire-reports/
 .gradle/
 out/
+# C++ build artifacts
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+*.app
+
+# CMake / build directories
+build/
+cmake-build-debug/
+cmake-build-release/
