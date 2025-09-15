@@ -1,28 +1,14 @@
-﻿# Build outputs
-target/
+﻿target/
 *.class
-
-# IDEs
 .idea/
 *.iml
 .vscode/
-
-# OS cruft
 .DS_Store
 Thumbs.db
-
-# Logs
 *.log
-
-# Maven wrapper (אם יש - תשאירי; אם אין - זה לא מזיק)
 .mvn/
-.mvn/wrapper/
 mvnw
 mvnw.cmd
-
-# Tests artifacts
 surefire-reports/
-
-# Java tooling caches
 .gradle/
 out/
